@@ -1,5 +1,12 @@
 # 🛡️ Mini SOC Lab — Wazuh + Kali Linux + Ubuntu
 
+
+## 👤 Project Author
+
+**Awais Khan**
+
+**Focus:** Cybersecurity / SOC / Blue Team / Security Monitoring
+
 > **Hands-on Security Operations Center project** demonstrating reconnaissance, attack simulation, endpoint telemetry, SIEM investigation, and evidence-based detection.
 
 <p align="center">
@@ -331,10 +338,10 @@ Possible next iterations:
 - Create a small incident-response playbook
 
 ---
-
+ 
 # 👨‍💻 Project Outcome
 
-> **Built a functional mini SOC where controlled attack activity generated endpoint telemetry, Wazuh collected and detected the activity, and the evidence was investigated and documented like a real SOC workflow.**
+> **Builting functional mini SOC where controlled attack activity generated endpoint telemetry, Wazuh collected and detected the activity, and the evidence was investigated and documented like a real SOC workflow.**
 
 ---
 
